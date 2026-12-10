@@ -1,0 +1,278 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #eee;
+    margin-bottom: 35px;
+}
+
+.quote-card {
+    background: white;
+    padding: 45px 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.quote-mark {
+    font-size: 65px;
+    color: #764ba2;
+    line-height: 1;
+}
+
+#quote {
+    font-size: 23px;
+    line-height: 1.6;
+    color: #333;
+    margin: 20px 0;
+}
+
+#author {
+    color: #764ba2;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5b3684;
+    transform: scale(1.05);
+}
+
+.footer {
+    color: white;
+    margin-top: 25px;
+    font-size: 14px;
+}
+#copy-quote {
+    background: #e9e3f1;
+    color: #764ba2;
+    margin-left: 10px;
+}
+
+#copy-quote:hover {
+    background: #d8c9e8;
+}
+
+button {
+    margin-top: 10px;
+}
+#quote, #author {
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Favourite Quotes Section */
+.favourites-section {
+    margin-top: 35px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.favourites-section h2 {
+    color: #764ba2;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.favourite-item {
+    background: #f7f3fb;
+    border-left: 4px solid #764ba2;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.favourite-item p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.favourite-item h4 {
+    color: #764ba2;
+    margin-bottom: 12px;
+}
+
+.favourite-item button {
+    background: #eee7f5;
+    color: #764ba2;
+    padding: 8px 18px;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.favourite-item button:hover {
+    background: #ded0ed;
+}
+
+/* Category Filter */
+.category-filter {
+    margin: 0 auto 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.category-filter label {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.category-filter select {
+    width: 220px;
+    padding: 13px 18px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    border-radius: 30px;
+    background: white;
+    color: #764ba2;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+.category-filter select:hover,
+.category-filter select:focus {
+    border-color: #e4d5f5;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.2);
+}
+#share-quote {
+    background: #f0eaf7;
+    color: #764ba2;
+    margin-left: 10px;
+}
+
+#share-quote:hover {
+    background: #ded0ed;
+}
+/* Quote Category Label */
+.quote-category {
+    display: inline-block;
+    background: #eee7f5;
+    color: #764ba2;
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    .container {
+        max-width: 100%;
+        margin-top: 25px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .quote-card {
+        padding: 30px 20px;
+    }
+
+    #quote {
+        font-size: 19px;
+    }
+
+    .quote-mark {
+        font-size: 50px;
+    }
+
+    .category-filter select {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .quote-card button {
+        margin: 6px 3px;
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    .favourites-section {
+        padding: 20px 15px;
+    }
+
+    .favourites-section h2 {
+        font-size: 21px;
+    }
+
+    .favourite-item {
+        padding: 15px;
+    }
+
+    .favourite-item p {
+        font-size: 15px;
+    }
+    .favourite-item p {
+        font-size: 15px;
+    }
+
+    .quote-card button {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #new-quote {
+        width: auto;
+        margin: 20px auto 0;
+    }
+}}

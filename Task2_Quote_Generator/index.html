@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Daily Inspiration</h1>
+        <p class="subtitle">A little inspiration for your day</p>
+
+        <div class="category-filter">
+    <label for="category">Choose a category:</label>
+
+    <select id="category">
+        <option value="All">All Quotes</option>
+        <option value="Motivation">Motivation</option>
+        <option value="Success">Success</option>
+        <option value="Wisdom">Wisdom</option>
+        <option value="Life">Life</option>
+    </select>
+</div>
+        <div class="quote-card">
+            <div class="quote-mark">“</div>
+
+          <p id="quote">
+    Your inspirational quote will appear here.
+</p>
+
+<p id="quote-category" class="quote-category">Motivation</p>
+
+<h3 id="author">Author</h3>
+
+            <button id="new-quote">New Quote</button>
+        </div>
+        <button id="copy-quote">Copy Quote</button>
+        <button id="favourite-quote">♡ Add to Favourites</button>
+        <button id="share-quote">Share Quote</button>
+        <div class="favourites-section">
+    <h2>My Favourite Quotes</h2>
+    <div id="favourites-list">
+        <p>Your favourite quotes will appear here.</p>
+    </div>
+</div>
+        <p class="footer">Take a moment. Find your inspiration.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
