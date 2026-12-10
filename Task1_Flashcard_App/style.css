@@ -1,0 +1,138 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main application container */
+.app-container {
+    background-color: white;
+    width: 90%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #243b53;
+    margin-bottom: 25px;
+}
+
+/* Flashcard styling */
+.flashcard {
+    background-color: #e3f2fd;
+    padding: 30px 20px;
+    border-radius: 10px;
+    min-height: 220px;
+}
+
+#card-number {
+    color: #52606d;
+    font-size: 14px;
+}
+
+#question {
+    color: #102a43;
+    margin: 25px 0;
+}
+
+#answer {
+    color: #087f5b;
+    font-weight: bold;
+}
+
+/* Hide the answer initially */
+.hidden {
+    display: none;
+}
+
+/* Button styling */
+button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #125ca1;
+}
+
+/* Navigation buttons */
+.navigation {
+    margin-top: 20px;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 480px) {
+    .app-container {
+        padding: 20px;
+    }
+
+    .flashcard {
+        padding: 20px 15px;
+    }
+}
+
+/* Manage flashcards section */
+.manage-section {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #d9e2ec;
+}
+
+.manage-section h2 {
+    color: #243b53;
+    margin-bottom: 20px;
+}
+
+/* Question and answer fields */
+#new-question,
+#new-answer {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #bcccdc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+#new-answer {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Buttons inside the management section */
+.form-buttons {
+    margin-bottom: 15px;
+}
+
+/* Edit and delete buttons */
+#manage-buttons button {
+    margin-top: 10px;
+}
+
+#cancel-edit {
+    background-color: #627d98;
+}
+
+#cancel-edit:hover {
+    background-color: #486581;
+}
